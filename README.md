@@ -11,11 +11,6 @@ Sou **Gabriel Jardim**, Analista Sankhya II
 ![PL/SQL](https://img.shields.io/badge/-PL%2FSQL-F80000?style=flat-square&logo=oracle&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 
-### 🔗 Integração e Arquitetura
-![APIs REST](https://img.shields.io/badge/-APIs%20REST-2196F3?style=flat-square&logo=fastapi&logoColor=white)
-![SOAP / Web Services](https://img.shields.io/badge/-SOAP%20%2F%20Web%20Services-795548?style=flat-square)
-![Integrações](https://img.shields.io/badge/-Integrações-9C27B0?style=flat-square)
-
 ### 🧠 Fundamentos
 ![Lógica de Programação](https://img.shields.io/badge/-Lógica%20de%20Programação-4CAF50?style=flat-square)
 ![Estruturas de Dados](https://img.shields.io/badge/-Estruturas%20de%20Dados-FF9800?style=flat-square)
