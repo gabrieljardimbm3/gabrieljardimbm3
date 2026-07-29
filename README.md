@@ -1,5 +1,5 @@
 ## 👨‍💻 Sobre mim
-Sou **Gabriel Jardim**, Analista Sankhya II
+Sou **Gabriel Jardim**, Analista Sankhya II - BM3 Group
 
 ### 🚀 Tecnologias
 ![Sankhya](https://img.shields.io/badge/-Sankhya-005CA9?style=flat-square&logoColor=white)
